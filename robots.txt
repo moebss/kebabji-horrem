@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# AI Search Crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+Sitemap: https://moebss.github.io/kebabji-horrem/sitemap.xml
